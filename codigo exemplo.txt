@@ -1,0 +1,11 @@
+import requests
+
+NTFY_TOPIC = "--Nome_do_chat_aqui--"  # ex: "cH4t_JuaR3z"
+
+def enviar_notificacao(mensagem="--Escreva_sua_mensagem_aqui--"):
+        requests.post(
+            f"https://ntfy.sh/{NTFY_TOPIC}",
+            data=mensagem.encode("utf-8"),
+            headers={"Title": "--Titulo_da_mensagem--", "Priority": "urgent"},
+            timeout=10,
+        )
