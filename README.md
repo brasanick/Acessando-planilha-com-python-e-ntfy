@@ -17,8 +17,16 @@ Script que escuta mensagens enviadas pelo app [ntfy](https://ntfy.sh) no celular
 
 ## Requisitos
 
+Nos requerimentos, adicionei algumas bibliotecas extras caso
+queira evoluir o código. 
+
+Explicação das bibliotecas extras:
+
+Pandas: Acessa e configura documento (incluindo .xsl e .csv)
+Pyautogui: Automação de tarefas em python no computador.
+
 ```bash
-pip install requests
+pip install requerimentos.txt
 ```
 
 ## Uso
