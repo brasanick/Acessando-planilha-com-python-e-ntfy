@@ -6,7 +6,7 @@ import requests
 TOPIC = "meu-pc-comandos-x7f2"  # troque por um nome único e secreto
 URL = f"https://ntfy.sh/{TOPIC}/json"
 
-CAMINHO_PLANILHA = r"C:\Users\NIck\Desktop\planilha_y.xlsx"
+CAMINHO_PLANILHA = r"C:\Users\usuario\Desktop\planilha_y.xlsx"
 
 ACOES = {
     "banana": lambda: subprocess.Popen(["python", "programa_x.py"]),
